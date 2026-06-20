@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>김민준 | Frontend Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── Hero ── -->
+  <section class="hero" id="home">
+    <nav class="nav">
+      <span class="nav-logo">MJ.</span>
+      <button class="nav-menu" id="menuBtn" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <div class="nav-drawer" id="drawer">
+      <button class="drawer-close" id="drawerClose" aria-label="메뉴 닫기">✕</button>
+      <ul>
+        <li><a href="#about" class="drawer-link">About</a></li>
+        <li><a href="#skills" class="drawer-link">Skills</a></li>
+        <li><a href="#work" class="drawer-link">Work</a></li>
+        <li><a href="#coffee" class="drawer-link">커피챗</a></li>
+        <li><a href="#contact" class="drawer-link">Contact</a></li>
+      </ul>
+    </div>
+    <div class="drawer-backdrop" id="backdrop"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">안녕하세요 👋</p>
+      <h1 class="hero-name">김민준</h1>
+      <h2 class="hero-role">Frontend Developer<br /><span class="accent">&amp; UI Designer</span></h2>
+      <p class="hero-desc">사용자 경험을 깊이 고민하고<br />아름다운 인터페이스를 만드는 개발자입니다.</p>
+      <div class="hero-cta">
+        <a href="#work" class="btn btn-primary">프로젝트 보기</a>
+        <a href="#contact" class="btn btn-ghost">연락하기</a>
+      </div>
+    </div>
+
+    <div class="hero-blob blob1"></div>
+    <div class="hero-blob blob2"></div>
+    <div class="scroll-indicator">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ── About ── -->
+  <section class="about section" id="about">
+    <div class="section-inner">
+      <span class="section-tag">About Me</span>
+      <h2 class="section-title">나를 소개합니다</h2>
+      <div class="about-avatar">
+        <div class="avatar-ring">
+          <div class="avatar-img">MJ</div>
+        </div>
+      </div>
+      <p class="about-text">
+        5년차 프론트엔드 개발자로, <strong>React</strong>와 <strong>TypeScript</strong>를 주력으로 사용합니다.
+        디자인 시스템 구축과 성능 최적화에 관심이 많으며,
+        팀과 함께 성장하는 것을 가장 소중하게 생각합니다.
+      </p>
+      <div class="stats-row">
+        <div class="stat-item">
+          <span class="stat-num">5+</span>
+          <span class="stat-label">Years Exp.</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">30+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">10+</span>
+          <span class="stat-label">Clients</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Skills ── -->
+  <section class="skills section" id="skills">
+    <div class="section-inner">
+      <span class="section-tag">Skills</span>
+      <h2 class="section-title">기술 스택</h2>
+
+      <div class="skill-group">
+        <h3 class="skill-group-title">Frontend</h3>
+        <div class="skill-chips">
+          <span class="chip chip-blue">React</span>
+          <span class="chip chip-blue">TypeScript</span>
+          <span class="chip chip-blue">Next.js</span>
+          <span class="chip chip-blue">Vue 3</span>
+          <span class="chip chip-blue">Tailwind CSS</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3 class="skill-group-title">Backend &amp; Infra</h3>
+        <div class="skill-chips">
+          <span class="chip chip-purple">Node.js</span>
+          <span class="chip chip-purple">Express</span>
+          <span class="chip chip-purple">Docker</span>
+          <span class="chip chip-purple">AWS</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3 class="skill-group-title">Design &amp; Tools</h3>
+        <div class="skill-chips">
+          <span class="chip chip-pink">Figma</span>
+          <span class="chip chip-pink">Storybook</span>
+          <span class="chip chip-pink">Git</span>
+          <span class="chip chip-pink">Jira</span>
+        </div>
+      </div>
+
+      <div class="bars">
+        <div class="bar-item" data-pct="92">
+          <div class="bar-label"><span>React / Next.js</span><span class="bar-pct">92%</span></div>
+          <div class="bar-track"><div class="bar-fill"></div></div>
+        </div>
+        <div class="bar-item" data-pct="85">
+          <div class="bar-label"><span>TypeScript</span><span class="bar-pct">85%</span></div>
+          <div class="bar-track"><div class="bar-fill"></div></div>
+        </div>
+        <div class="bar-item" data-pct="78">
+          <div class="bar-label"><span>UI / UX Design</span><span class="bar-pct">78%</span></div>
+          <div class="bar-track"><div class="bar-fill"></div></div>
+        </div>
+        <div class="bar-item" data-pct="70">
+          <div class="bar-label"><span>Node.js / AWS</span><span class="bar-pct">70%</span></div>
+          <div class="bar-track"><div class="bar-fill"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Work ── -->
+  <section class="work section" id="work">
+    <div class="section-inner">
+      <span class="section-tag">Work</span>
+      <h2 class="section-title">프로젝트</h2>
+
+      <div class="project-cards">
+        <article class="card" data-color="#6366f1">
+          <div class="card-thumb" style="background: linear-gradient(135deg,#6366f1,#8b5cf6)">
+            <span class="card-icon">🛒</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">E-Commerce</span>
+            <h3 class="card-title">ShopFlow</h3>
+            <p class="card-desc">React + TypeScript로 구축한 풀스택 쇼핑몰. 실시간 재고 관리 및 결제 시스템 통합.</p>
+            <div class="card-techs">
+              <span>React</span><span>TypeScript</span><span>Node.js</span>
+            </div>
+          </div>
+          <a href="#" class="card-link" aria-label="ShopFlow 보기">→</a>
+        </article>
+
+        <article class="card" data-color="#ec4899">
+          <div class="card-thumb" style="background: linear-gradient(135deg,#ec4899,#f43f5e)">
+            <span class="card-icon">📊</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Dashboard</span>
+            <h3 class="card-title">AnalyticsPro</h3>
+            <p class="card-desc">복잡한 데이터를 직관적인 차트로 시각화하는 실시간 분석 대시보드.</p>
+            <div class="card-techs">
+              <span>Next.js</span><span>D3.js</span><span>Prisma</span>
+            </div>
+          </div>
+          <a href="#" class="card-link" aria-label="AnalyticsPro 보기">→</a>
+        </article>
+
+        <article class="card" data-color="#10b981">
+          <div class="card-thumb" style="background: linear-gradient(135deg,#10b981,#059669)">
+            <span class="card-icon">🎨</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Design System</span>
+            <h3 class="card-title">NovUI</h3>
+            <p class="card-desc">접근성을 고려한 재사용 가능한 컴포넌트 라이브러리. 50+ 컴포넌트 포함.</p>
+            <div class="card-techs">
+              <span>React</span><span>Storybook</span><span>Figma</span>
+            </div>
+          </div>
+          <a href="#" class="card-link" aria-label="NovUI 보기">→</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Timeline ── -->
+  <section class="timeline section" id="career">
+    <div class="section-inner">
+      <span class="section-tag">Career</span>
+      <h2 class="section-title">경력 사항</h2>
+      <div class="timeline-list">
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <span class="tl-year">2022 – 현재</span>
+            <h3 class="tl-company">TechCorp Korea</h3>
+            <p class="tl-role">Senior Frontend Developer</p>
+            <p class="tl-desc">디자인 시스템 구축, 성능 최적화 (LCP 40% 개선)</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <span class="tl-year">2020 – 2022</span>
+            <h3 class="tl-company">StartupXYZ</h3>
+            <p class="tl-role">Frontend Developer</p>
+            <p class="tl-desc">SPA 아키텍처 설계 및 모바일 반응형 UI 개발</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <span class="tl-year">2019 – 2020</span>
+            <h3 class="tl-company">WebAgency</h3>
+            <p class="tl-role">Junior Developer</p>
+            <p class="tl-desc">다양한 클라이언트 웹 프로젝트 진행</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Coffee Chat ── -->
+  <section class="coffee section" id="coffee">
+    <div class="section-inner">
+      <span class="section-tag">Coffee Chat</span>
+      <h2 class="section-title">커피챗 신청</h2>
+
+      <div class="coffee-hero">
+        <div class="coffee-cup">☕</div>
+        <div class="coffee-ripple r1"></div>
+        <div class="coffee-ripple r2"></div>
+        <div class="coffee-ripple r3"></div>
+      </div>
+
+      <p class="coffee-desc">
+        개발 커리어, 사이드 프로젝트, 기술 스택 고민 등<br />
+        어떤 이야기든 편하게 나눠요.<br />
+        <strong>30분짜리 가벼운 대화</strong>를 환영합니다.
+      </p>
+
+      <div class="coffee-topics">
+        <div class="topic-chip">💻 개발 커리어</div>
+        <div class="topic-chip">🚀 사이드 프로젝트</div>
+        <div class="topic-chip">🎨 UI/UX 디자인</div>
+        <div class="topic-chip">📦 기술 스택</div>
+        <div class="topic-chip">🤝 협업 제안</div>
+      </div>
+
+      <div class="coffee-avail">
+        <span class="avail-dot"></span>
+        <span>현재 커피챗 신청을 받고 있어요</span>
+      </div>
+
+      <button class="btn btn-coffee" id="coffeeBtn">
+        <span>☕</span> 커피챗 신청하기
+      </button>
+    </div>
+  </section>
+
+  <!-- ── Coffee Modal ── -->
+  <div class="coffee-modal" id="coffeeModal" role="dialog" aria-modal="true" aria-label="커피챗 신청">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-sheet" id="modalSheet">
+      <div class="modal-handle"></div>
+      <div class="modal-header">
+        <h3 class="modal-title">☕ 커피챗 신청</h3>
+        <button class="modal-close" id="modalClose" aria-label="닫기">✕</button>
+      </div>
+      <form class="cform" id="coffeeForm" novalidate>
+        <div class="cform-group">
+          <label class="cform-label" for="cf-name">이름 <span class="req">*</span></label>
+          <input class="cform-input" id="cf-name" type="text" placeholder="홍길동" autocomplete="name" required />
+          <span class="cform-err" id="err-name"></span>
+        </div>
+        <div class="cform-group">
+          <label class="cform-label" for="cf-contact">연락처 <span class="req">*</span></label>
+          <input class="cform-input" id="cf-contact" type="text" placeholder="이메일 또는 전화번호" autocomplete="email" required />
+          <span class="cform-err" id="err-contact"></span>
+        </div>
+        <div class="cform-group">
+          <label class="cform-label" for="cf-msg">문의 내용 <span class="req">*</span></label>
+          <textarea class="cform-input cform-textarea" id="cf-msg" placeholder="어떤 이야기를 나누고 싶으신가요?" rows="4" required></textarea>
+          <span class="cform-err" id="err-msg"></span>
+        </div>
+        <button class="btn btn-primary cform-submit" type="submit">신청하기 →</button>
+      </form>
+      <div class="cform-success" id="coffeeSuccess" hidden>
+        <div class="success-icon">🎉</div>
+        <h4>신청이 완료됐어요!</h4>
+        <p>구글 폼도 새 탭에서 열렸어요.<br />빠른 시일 내에 연락드리겠습니다 ☕</p>
+        <a class="success-link"
+           href="https://docs.google.com/forms/d/e/1FAIpQLSeoDj8iUHnl95etNstaAM-Wl7CijzqLSpsqA0li7MBAB3A7wQ/viewform"
+           target="_blank" rel="noopener">
+          구글 폼 직접 열기 →
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Contact ── -->
+  <section class="contact section" id="contact">
+    <div class="section-inner">
+      <span class="section-tag">Contact</span>
+      <h2 class="section-title">함께 일해요</h2>
+      <p class="contact-desc">새로운 프로젝트나 협업 제안은 언제든지 환영합니다.</p>
+
+      <div class="contact-links">
+        <a href="mailto:minjun@example.com" class="contact-item">
+          <span class="contact-icon">✉️</span>
+          <div>
+            <span class="contact-label">Email</span>
+            <span class="contact-value">minjun@example.com</span>
+          </div>
+          <span class="contact-arrow">→</span>
+        </a>
+        <a href="https://github.com/" target="_blank" rel="noopener" class="contact-item">
+          <span class="contact-icon">🐙</span>
+          <div>
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">github.com/minjun</span>
+          </div>
+          <span class="contact-arrow">→</span>
+        </a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener" class="contact-item">
+          <span class="contact-icon">💼</span>
+          <div>
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">linkedin.com/in/minjun</span>
+          </div>
+          <span class="contact-arrow">→</span>
+        </a>
+        <a href="#" class="contact-item">
+          <span class="contact-icon">📄</span>
+          <div>
+            <span class="contact-label">Resume</span>
+            <span class="contact-value">이력서 다운로드</span>
+          </div>
+          <span class="contact-arrow">↓</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer class="footer">
+    <p>© 2026 김민준. Crafted with ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
